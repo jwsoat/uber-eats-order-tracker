@@ -1,10 +1,10 @@
 {
   "domain": "uber_eats",
   "name": "Uber Eats",
-  "documentation": "https://github.com/zodyking/uber-eats-order-tracker",
+  "documentation": "https://github.com/jwsoat/uber-eats-order-tracker",
   "requirements": [],
   "dependencies": ["http", "frontend", "panel_custom"],
-  "codeowners": ["@zodyking"],
+  "codeowners": ["@Jwsoat"],
   "iot_class": "cloud_polling",
   "version": "1.4.8",
   "config_flow": true,
